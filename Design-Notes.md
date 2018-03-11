@@ -1,4 +1,3 @@
-# Design Notes
 ## Search bar:
 
 **By default, a single line at top of search results containing**:
