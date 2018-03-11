@@ -1,5 +1,3 @@
-# Project 2: Data Model and Views
-
 ## Overview
 The goal of this project is to design and implement a data model for your team web application and implement views that will dynamically render the application views in the browser with mock data from the database.
 
