@@ -89,7 +89,7 @@ Templates and Views Overview
 You must implement the URL mappings for your application, view functions/classes, and template files to render your applications user interface (UI). Your views must be dynamically rendered with data from your data model. 
 
 ### Task #1: 
-Implement the URL mappings for your team’s application in your web applications urls.py file. Your URL mappings should follow the procedure outlined in the Creating our Home Page from MDN.
+Implement the URL mappings for your team’s application in your web applications `urls.py` file. Your URL mappings should follow the procedure outlined in the Creating our Home Page from MDN.
 
 ### Task #2: 
 Convert the mock UIs your team submitted from Project 1 into template files as described in Creating our Home Page from MDN. You must use the Django template language to accomplish this task.
@@ -108,22 +108,27 @@ The following steps should be performed for each mock user interface (UI) view y
 For each mock user interface:
 
 Create a new template file in the proper folder. It will help if you start by copying your HTML from your mock UI submitted for Project 1. You should then replace the mock data parts of your template with template tags and template variables which will be filled in by a view’s rendering process. We suggest as a first pass to only replace some of the mock data to make sure things are working.
-Implement a new view function/class in your application’s views.py file for the UIs template file. This view function should request the data from your data model and pass along the data in the context of the render function. We suggest to start simple by only passing in one or two context data to make sure things are working.
-Implement a URL mapping in the application’s urls.py file for the UIs view function/class. You should choose a URL path that makes sense for this UI view.
+Implement a new view function/class in your application’s `views.py` file for the UIs template file. This view function should request the data from your data model and pass along the data in the context of the render function. We suggest to start simple by only passing in one or two context data to make sure things are working.
+Implement a URL mapping in the application’s `urls.py` file for the UIs view function/class. You should choose a URL path that makes sense for this UI view.
 
-This step should be an iterative process where you slowly add additional details to your UI views. Start by implementing a single URL, View, Template for a single UI page. Start as simple as possible. It will save you lots of time. Note: Do not forget to add an include in the Django project’s urls.py file so that Django will properly route HTTP requests intended for your web application. (See Creating a Skeleton Website for more details)
+This step should be an iterative process where you slowly add additional details to your UI views. Start by implementing a single URL, View, Template for a single UI page. Start as simple as possible. It will save you lots of time. Note: Do not forget to add an include in the Django project’s `urls.py` file so that Django will properly route HTTP requests intended for your web application. (See Creating a Skeleton Website for more details)
 
 
 ## Part 3: Team Write Up
 Your team must submit a written 1 page document with the following sections:
 
-### Overview: A brief overview of your application. Please highlight any changes from your project proposal since the Project 1 submission.
-Team Members: A list of your team members
-Github Repository: A link to your team’s Github repository
-Design Overview: A brief design overview of your data model as implemented in Django, the important URL routes, and the implemented UI views.
-Problems/Successes: A brief overview of the problems and successes your team encountered. This includes team communication problems/successes, what worked and what didn’t, implementation problems/successes, what worked and what didn’t, and what your team can do to improve collaboration and implementation for the next Project submission.
+### Overview: 
+A brief overview of your application. Please highlight any changes from your project proposal since the Project 1 submission.
+**Team Members**: 
+A list of your team members
+**Github Repository**: 
+A link to your team’s Github repository
+**Design Overview**:
+A brief design overview of your data model as implemented in Django, the important URL routes, and the implemented UI views.
+**Problems/Successes**: 
+A brief overview of the problems and successes your team encountered. This includes team communication problems/successes, what worked and what didn’t, implementation problems/successes, what worked and what didn’t, and what your team can do to improve collaboration and implementation for the next Project submission.
 
-NOTE: This has a 1-page limit. Be brief, but be concise. Use the space wisely.
+**NOTE:** This has a 1-page limit. Be brief, but be concise. Use the space wisely.
 
 ## Part 4: Individual Write Up
 Each team member must submit one or two written paragraphs attached to the team writeup that describes exactly what you did as an individual and the percentage of work you contributed to the project as a whole.
@@ -134,7 +139,7 @@ It doesn’t help you to exaggerate your contributions. If we find that you were
 
 ### Notes
 Running the Application
-The software artifact you submit must be a functioning Django application that will allow the course staff to easily run your web application and visit it through a web browser (we will use Chrome). That is, we should be able to run: python3 manage.py runserver and view your app in Chrome. If you are unsure if this will work you should zip up your project and try to run it from a different folder or machine to see if this works.
+The software artifact you submit must be a functioning Django application that will allow the course staff to easily run your web application and visit it through a web browser (we will use Chrome). That is, we should be able to run: `python3 manage.py runserver` and view your app in Chrome. If you are unsure if this will work you should zip up your project and try to run it from a different folder or machine to see if this works.
 
 **Not Required**
 You should not include any login/logout views as your application currently does not support multiple users - this will come later.
@@ -146,39 +151,37 @@ Your application should provide basic navigational features. We should be able t
 You must include a populated database in your submission.
 You must submit a running application.
 
-
-
-Static Assets
+**Static Assets**
 If your application requires static assets such as custom CSS or images you must setup a static route in your application to serve such files. You can review how to do this from past homework assignments. In particular, how to setup the static URL mapping (Creating a Skeleton Website) and how to reference static files in a template (Creating our Homepage).
 
-Mocking versus Feature Complete
+**Mocking versus Feature Complete**
 We recognize that your team may have bigger ideas. Remember, this is not a final submission. The goal with this project is to create a prototype of what your application might look like and to incorporate URL mappings, views, and templates to demonstrate the capabilities of your data model and linking between views. Keep it simple, make it work, there is time later to be fancy and add additional functionality.
 
 # Rubric
 
 **Part 1 Data Model (35 Points)**
 <ul>
-<li>10 points for a completed data model diagram.</li>
-<li>10 points for data model entities implemented in Python/Django.</li>
-<li>5 points for a functioning admin site.</li>
-<li>10 points for the addition of mock data.</li>
+<li>**10 points** for a completed data model diagram.</li>
+<li>**10 points** for data model entities implemented in Python/Django.</li>
+<li>**5 points** for a functioning admin site.</li>
+<li>**10 points** for the addition of mock data.</li>
 </ul>
 
 **Part 2 Templates and Views (35 Points)**
 <ul>
-<li>10 points for the implementation of template files.</li>
-<li>15 points for the implementation of view functions/classes.</li>
-<li>10 points for the implementation of URL mappings.</li>
+<li>**10 points** for the implementation of template files.</li>
+<li>**15 points** for the implementation of view functions/classes.</li>
+<li>**10 points** for the implementation of URL mappings.</li>
 </ul>
 
 **Part 3 Team Write Up (15 Points)**
 <ul>
-<li>15 points for the team writeup.</li>
+<li>**15 points** for the team writeup.</li>
 </ul>
 
 **Part 4 Individual Write Up (15 Points)**
 <ul>
-<li>15 points for the individual writeup.</li>
+<li>**15 points** for the individual writeup.</li>
 </ul>
 
 # Submission
