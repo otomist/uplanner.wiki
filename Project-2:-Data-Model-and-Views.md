@@ -161,27 +161,27 @@ We recognize that your team may have bigger ideas. Remember, this is not a final
 
 **Part 1 Data Model (35 Points)**
 <ul>
-<li>**10 points** for a completed data model diagram.</li>
-<li>**10 points** for data model entities implemented in Python/Django.</li>
-<li>**5 points** for a functioning admin site.</li>
-<li>**10 points** for the addition of mock data.</li>
+<li><b>10 points</b> for a completed data model diagram.</li>
+<li><b>10 points</b> for data model entities implemented in Python/Django.</li>
+<li><b>5 points</b> for a functioning admin site.</li>
+<li><b>10 points</b> for the addition of mock data.</li>
 </ul>
 
 **Part 2 Templates and Views (35 Points)**
 <ul>
-<li>**10 points** for the implementation of template files.</li>
-<li>**15 points** for the implementation of view functions/classes.</li>
-<li>**10 points** for the implementation of URL mappings.</li>
+<li><b>10 points</b> for the implementation of template files.</li>
+<li><b>15 points</b> for the implementation of view functions/classes.</li>
+<li><b>10 points</b> for the implementation of URL mappings.</li>
 </ul>
 
 **Part 3 Team Write Up (15 Points)**
 <ul>
-<li>**15 points** for the team writeup.</li>
+<li><b>15 points</b> for the team writeup.</li>
 </ul>
 
 **Part 4 Individual Write Up (15 Points)**
 <ul>
-<li>**15 points** for the individual writeup.</li>
+<li><b>15 points</b> for the individual writeup.</li>
 </ul>
 
 # Submission
