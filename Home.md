@@ -5,8 +5,9 @@ This is a website made by UMass students for UMass students. Our goal is to help
 
 ### Things we are working on
 <ul>
-<li>Django Backend</li>
-<li></li>
-<li></li>
-<li></li>
+<li><a href="https://github.com/frumsy/uplanner/projects/2">Django Backend</a></li>
+<li><a href="https://github.com/frumsy/uplanner/projects/4">Parsing Spire Data</a></li>
+<li><a href="https://github.com/frumsy/uplanner/projects/1">Scheduler</a></li>
+<li><a href="https://github.com/frumsy/uplanner/projects/1">Change Search Bar</a></li>
+<li>Make our repository look nicer</li>
 </ul>
