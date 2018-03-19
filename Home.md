@@ -9,5 +9,6 @@ This is a website made by UMass students for UMass students. Our goal is to help
 <li><a href="https://github.com/frumsy/uplanner/projects/4">Parsing Spire Data</a></li>
 <li><a href="https://github.com/frumsy/uplanner/projects/1">Scheduler</a></li>
 <li><a href="https://github.com/frumsy/uplanner/projects/1">Change Search Bar</a></li>
+<li><a href="https://github.com/frumsy/uplanner/projects/5">Course flowchart</a></li>
 <li>Make our repository look nicer</li>
 </ul>
